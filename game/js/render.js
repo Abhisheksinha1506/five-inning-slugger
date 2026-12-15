@@ -30,7 +30,7 @@
   }
 
   /* ---------- scenery ---------- */
-  function drawStadium(ctx, W, H, t) {
+  function drawStadium(ctx, W, H, t, s) {
     const C = D.colors;
     // sky with sun glow
     const sky = ctx.createLinearGradient(0, 0, 0, H * 0.55);
@@ -322,7 +322,7 @@
       return;
     }
 
-    const { cx, py } = drawStadium(ctx, W, H, t);
+    const { cx, py } = drawStadium(ctx, W, H, t, s);
     drawCrowd(ctx, W, H, t);
 
     if (s.status === "gameOver") {
