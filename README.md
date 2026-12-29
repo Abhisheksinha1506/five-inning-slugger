@@ -8,6 +8,9 @@ Five innings of timed batting and fielding against the computer.
 
 **Play it:** https://five-inning-slugger.vercel.app
 
+
+![five-inning-slugger Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Full baseball loop** — pitch, swing, contact, base running,
